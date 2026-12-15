@@ -412,3 +412,6 @@ mod tests {
             .expect("write dc42 seed");
     }
 }
+
+mod capabilities;
+pub use capabilities::CAPABILITIES;
